@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.0.27](https://github.com/jobtrek/toudou/compare/v1.0.26...v1.0.27) (2026-11-30)
+
+
+### Documentation
+
+* document PostgreSQL major version upgrade ([#153](https://github.com/jobtrek/toudou/issues/153)) ([9670624](https://github.com/jobtrek/toudou/commit/9670624ac3009a4e5be693dcf497d5c6f499aa3c))
+
+
+### Build System
+
+* **deps:** bump postgres from 18.6 to 19.0 ([#149](https://github.com/jobtrek/toudou/issues/149)) ([c39351b](https://github.com/jobtrek/toudou/commit/c39351baea50a6ab2ecf034abd06fc485a46a882))
+* **deps:** bump postgrest/postgrest from v16.5 to v16.6 ([#151](https://github.com/jobtrek/toudou/issues/151)) ([56f69a4](https://github.com/jobtrek/toudou/commit/56f69a41a4e7f1ab24aa16e90a62fa52ac1f66c9))
+* **deps:** bump swaggerapi/swagger-ui from v5.34.1 to v5.36.0 ([#152](https://github.com/jobtrek/toudou/issues/152)) ([cb45e76](https://github.com/jobtrek/toudou/commit/cb45e76d39f6178be034ae591ccbc595c42bd2d9))
+
 ## [1.0.26](https://github.com/jobtrek/toudou/compare/v1.0.25...v1.0.26) (2026-11-16)
 
 
