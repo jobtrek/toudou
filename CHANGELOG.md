@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.28](https://github.com/jobtrek/toudou/compare/v1.0.27...v1.0.28) (2026-12-16)
+
+
+### Build System
+
+* **deps:** bump postgrest/postgrest from v16.6 to v16.8 ([#155](https://github.com/jobtrek/toudou/issues/155)) ([@dependabot](https://github.com/dependabot)[bot]) ([c24328a](https://github.com/jobtrek/toudou/commit/c24328a7bffbeeed596d4d16d5edf883d4a46f46))
+
 ## [1.0.27](https://github.com/jobtrek/toudou/compare/v1.0.26...v1.0.27) (2026-11-30)
 
 
